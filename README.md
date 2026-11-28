@@ -193,14 +193,14 @@ Private, no public link: SIH-project-, Smart-india-final-repo — hackathon back
 
 <div align="center">
   <a href="https://github.com/thiteswapnil1212-hue?tab=achievements">
-    <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="120" alt="Pull Shark" />
+    <img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="120" alt="Pull Shark ×2 Bronze" />
     <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="120" alt="YOLO" />
   </a>
 </div>
 
 <p align="center">
 
-🦈 **Pull Shark** — merged pull requests · 🚀 **YOLO** — merged a PR with no review
+🦈 **Pull Shark ×2 (Bronze)** — 16+ merged pull requests · 🚀 **YOLO** — merged a PR with no review
 
 </p>
 
