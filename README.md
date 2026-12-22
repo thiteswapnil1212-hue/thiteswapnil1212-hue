@@ -96,5 +96,5 @@ SkillGrid, ANVIX-AI and StockSense are projects I built to learn by shipping rea
 
 - GitHub: https://github.com/thiteswapnil1212-hue
 - LinkedIn: https://www.linkedin.com/in/swapnil-thite-108098385/
-- Portfolio: https://swapnil-portfolio-silk.vercel.app/?mode=recruiter
+- Portfolio: https://swapnil-thite.vercel.app/recruiter
 - Email: thiteswapnil1212@gmail.com
