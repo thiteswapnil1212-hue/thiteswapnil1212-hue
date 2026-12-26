@@ -51,13 +51,20 @@ SkillGrid, ANVIX-AI and StockSense are projects I built to learn by shipping rea
 | **SkillPath** | Adaptive learning and assessment portal built for a hackathon | [Live](https://skillpath-rose.vercel.app/) | [Repo](https://github.com/thiteswapnil1212-hue/skillpath) |
 | **Mauli Interior Website** | Website for Mauli Interior, Moshi Pune: products, projects and 3D studio | [Live](https://mauliinterior-stores-web.vercel.app/) | [Repo](https://github.com/thiteswapnil1212-hue/INTERIOR-STORES-WEB) |
 
+## Open Source
+
+- **1 pull request merged** — [AFFiNE](https://github.com/toeverything/AFFiNE/pull/16127) (mini audio player accessible names)
+- **16 pull requests in review** across Excalidraw, Supabase, PostHog, Backstage, Immich, Hoppscotch, Plane, Langfuse, Documenso, Appsmith, Umami, Plausible, NocoDB, Linkwarden, PLANKA and Ant Design — mostly accessibility fixes: giving icon-only buttons accessible names so screen-reader and keyboard users can use them
+
+---
+
 ## Tech Stack
 
 `Next.js` · `TypeScript` · `React` · `JavaScript` · `Python` · `Supabase` · `PostgreSQL` · `Tailwind CSS` · `AI API Integration (Groq, Gemini)` · `OpenCV` · `MediaPipe` · `Git` · `Vercel`
 
 ## Hackathons
 
-- **INCURSION 2027** — registered with team THE LAST AVENGERS; Round 1 PPT in progress
+- **INCURSION 2027** — registered with team THE LAST AVENGERS; Round 1 PPT submitted (Dec 2026)
 - **CuriousPARC 2026** — Adaptive Emergency Response system with AI agents and human approval
 - **Devkraft PS2** — SkillPath, an adaptive learning and assessment portal
 - **Smart India Hackathon** — Nirman Drushti, infrastructure monitoring and risk analysis
