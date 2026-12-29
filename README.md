@@ -54,7 +54,7 @@ SkillGrid, ANVIX-AI and StockSense are projects I built to learn by shipping rea
 ## Open Source
 
 - **1 pull request merged** — [AFFiNE](https://github.com/toeverything/AFFiNE/pull/16127) (mini audio player accessible names)
-- **16 pull requests in review** across Excalidraw, Supabase, PostHog, Backstage, Immich, Hoppscotch, Plane, Langfuse, Documenso, Appsmith, Umami, Plausible, NocoDB, Linkwarden, PLANKA and Ant Design — mostly accessibility fixes: giving icon-only buttons accessible names so screen-reader and keyboard users can use them
+- **15 pull requests in review** across Excalidraw, Supabase, PostHog, Backstage, Immich, Hoppscotch, Plane, Langfuse, Documenso, Appsmith, Umami, Plausible, Linkwarden, PLANKA and Ant Design — mostly accessibility fixes: giving icon-only buttons accessible names so screen-reader and keyboard users can use them
 
 ---
 
